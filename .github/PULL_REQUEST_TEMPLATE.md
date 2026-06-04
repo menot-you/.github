@@ -19,6 +19,12 @@
 - [ ] No `.unwrap()` or `.expect()` in production code paths
 - [ ] Commit messages follow `type(scope): description` convention
 - [ ] All changed files are under 400 LOC
+- [ ] License matches Apache-2.0
+
+## Integration / Agent Specifics
+
+- [ ] For MCP updates: `server.json` schema updated/validated and `smithery.yaml` verified.
+- [ ] For Claude Plugin updates: `plugin.json` validated via `claude plugin validate`.
 
 ## Blast radius
 

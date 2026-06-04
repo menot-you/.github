@@ -1,0 +1,43 @@
+name: 💡 Suggest a New MCP Server
+description: Suggest an API integration or tool collection to expose via MCP.
+title: "[MCP Suggestion]: "
+labels: ["mcp-suggestion", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting a new MCP server for the ecosystem!
+  - type: input
+    id: mcp_name
+    attributes:
+      label: MCP Server Name
+      placeholder: e.g. mcp-notion, mcp-linear
+    validations:
+      required: true
+  - type: textarea
+    id: api_reference
+    attributes:
+      label: API or Service Details
+      description: Provide links to the API documentation, SDKs, or tools you want to integrate.
+      placeholder: e.g. https://developers.notion.com/
+    validations:
+      required: true
+  - type: textarea
+    id: use_cases
+    attributes:
+      label: Key Use Cases
+      description: Describe how AI coding agents (like Claude Code) will use these tools.
+      placeholder: |
+        1. Agent needs to read project tasks from Linear
+        2. Agent needs to update task status based on code commits
+    validations:
+      required: true
+  - type: checkboxes
+    id: open_source_availability
+    attributes:
+      label: Service Availability
+      options:
+        - label: The target API has a free tier or is open source.
+          required: false
+        - label: I am willing to help test or implement this MCP.
+          required: false

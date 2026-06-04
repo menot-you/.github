@@ -1,0 +1,49 @@
+name: 🐛 Bug Report
+description: Create a report to help us improve the ecosystem.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill out this bug report!
+  - type: textarea
+    id: reproduction_steps
+    attributes:
+      label: Steps to Reproduce
+      description: |
+        How did you encounter this bug? Please list the exact steps.
+      placeholder: |
+        1. Install nott plugin via /plugin add
+        2. Execute command X
+        3. See error Y
+    validations:
+      required: true
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: Expected Behavior
+      description: What should have happened?
+      placeholder: e.g. The plugin should load and enable hooks.
+    validations:
+      required: true
+  - type: textarea
+    id: actual_behavior
+    attributes:
+      label: Actual Behavior
+      description: What happened instead? Include logs or error dumps verbatim.
+    validations:
+      required: true
+  - type: input
+    id: version_info
+    attributes:
+      label: Environment & Version Info
+      description: CLI/Agent version (nott --version, claude --version) and OS (macOS, Ubuntu).
+      placeholder: e.g. nott 0.89.6, Claude Code 0.8.2, macOS 14.5
+    validations:
+      required: true
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional Context
+      description: Any other logs, screenshots, or code context.
