@@ -13,4 +13,4 @@ carries the build, test, and toolchain specifics — read it first.
   [Developer Certificate of Origin](https://developercertificate.org/).
 - Be civil. See `CODE_OF_CONDUCT.md`.
 
-License: by contributing you agree your work is licensed under **Apache-2.0**.
+License: each repository's `LICENSE` governs contributions to that repository.

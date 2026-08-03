@@ -5,10 +5,13 @@ own `SECURITY.md`.
 
 ## Reporting a Vulnerability
 
-**Do NOT open a public issue.** Email **security@nott.im** (or use a repo's private
-vulnerability reporting where enabled). We acknowledge within **48 hours** and aim
-for a fix or mitigation plan within **7 business days**. Please include a
-description, reproduction steps, and an impact assessment.
+**Do NOT open a public issue.** Use the repository's private vulnerability
+reporting, or the organization's [private report form] if the repository does not
+provide one. We acknowledge within **48 hours** and aim for a fix or mitigation
+plan within **7 business days**. Please include a description, reproduction steps,
+and an impact assessment.
+
+[private report form]: https://github.com/menot-you/.github/security/advisories/new
 
 ## Secret Storage
 

@@ -19,7 +19,7 @@
 - [ ] No `.unwrap()` or `.expect()` in production code paths
 - [ ] Commit messages follow `type(scope): description` convention
 - [ ] All changed files are under 400 LOC
-- [ ] License matches Apache-2.0
+- [ ] License and contribution terms match this repository's `LICENSE`
 
 ## Integration / Agent Specifics
 
